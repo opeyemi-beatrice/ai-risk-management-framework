@@ -33,15 +33,15 @@ aligned with the CRISC 8th Edition framework.
 
 ### Before Controls (Inherent Risk)
 - 3 Critical risks
-- 32 High risks
-- 18 Medium risks
-- 2 Low risks
+- 46 High risks
+- 6 Medium risks
+- 0 Low risks
 
 ### After Controls (Residual Risk)
 - 0 Critical risks
 - 2 High risks
-- 26 Medium risks
-- 27 Low risks
+- 42 Medium risks
+- 11 Low risks
 
 ## Frameworks Referenced
 
